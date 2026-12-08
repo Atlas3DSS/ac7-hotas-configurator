@@ -183,3 +183,7 @@ MIT License - see [LICENSE](LICENSE) file.
 This tool modifies ACE COMBAT 7's Input.ini configuration file. While it creates standard-format entries, use at your own risk. Back up your Input.ini before making changes.
 
 Not affiliated with Bandai Namco Entertainment or Project Aces.
+
+---
+
+*Open frontier questions & prior-art calls: [nulspec.com/questions](https://nulspec.com/questions/) · Minimal Viable Corpus v1.1 (`btih:6bb952396faccd6d30d9b3e5b76d51b30582cc0b`) — pointers to earlier work or concrete counterexamples are welcome.*
